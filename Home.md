@@ -13,5 +13,5 @@ With love to the Trading COmmunity
 - HeistTrader ( a.k.a mowgli)
 
 * the link is shared below
-* https://cutt.ly/pwdvP6nX
+* Available Next weekend
 
